@@ -1,0 +1,122 @@
+/* Transcription Extractor Styles */
+
+/* No custom styles needed for inline button - using tldv.io native classes */
+
+/* Floating button (fallback) */
+.transcription-extractor-floating {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.transcription-extractor-floating-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #ffffff;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.transcription-extractor-floating-button:hover:not(:disabled) {
+  background: #f9fafb;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.transcription-extractor-floating-button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.transcription-extractor-floating-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.transcription-extractor-floating-button svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+}
+
+/* Notification styles */
+.transcription-extractor-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 16px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  z-index: 10000;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  max-width: 400px;
+}
+
+.transcription-extractor-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.transcription-extractor-notification.success {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+}
+
+.transcription-extractor-notification.error {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+}
+
+/* Dark mode for floating button */
+@media (prefers-color-scheme: dark) {
+  .transcription-extractor-floating-button {
+    background: #1f2937;
+    color: #e5e7eb;
+    border-color: #374151;
+  }
+
+  .transcription-extractor-floating-button:hover:not(:disabled) {
+    background: #374151;
+  }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .transcription-extractor-floating {
+    top: 60px;
+    right: 12px;
+  }
+
+  .transcription-extractor-floating-button {
+    padding: 8px 12px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .transcription-extractor-floating-button svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .transcription-extractor-notification {
+    bottom: 16px;
+    right: 16px;
+    left: 16px;
+    max-width: none;
+  }
+}

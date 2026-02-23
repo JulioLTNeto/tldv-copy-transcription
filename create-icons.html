@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Generate Extension Icons</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f0f0f0;
+    }
+    .instructions {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    canvas {
+      border: 1px solid #ddd;
+      margin: 10px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="instructions">
+    <h1>Generate Extension Icons</h1>
+    <p>Right-click on each canvas below and "Save image as..." with the corresponding filename:</p>
+    <ul>
+      <li>First canvas → <strong>icon16.png</strong></li>
+      <li>Second canvas → <strong>icon48.png</strong></li>
+      <li>Third canvas → <strong>icon128.png</strong></li>
+    </ul>
+    <canvas id="icon16" width="16" height="16"></canvas>
+    <canvas id="icon48" width="48" height="48"></canvas>
+    <canvas id="icon128" width="128" height="128"></canvas>
+  </div>
+
+  <script>
+    function drawIcon(canvas) {
+      const ctx = canvas.getContext('2d');
+      const size = canvas.width;
+
+      // Background gradient
+      const gradient = ctx.createLinearGradient(0, 0, size, size);
+      gradient.addColorStop(0, '#667eea');
+      gradient.addColorStop(1, '#764ba2');
+
+      // Draw rounded rectangle background
+      ctx.fillStyle = gradient;
+      ctx.beginPath();
+      ctx.roundRect(0, 0, size, size, size * 0.15);
+      ctx.fill();
+
+      // Draw document icon
+      const padding = size * 0.2;
+      const docWidth = size - padding * 2;
+      const docHeight = size - padding * 2;
+
+      ctx.fillStyle = 'white';
+      ctx.beginPath();
+      ctx.roundRect(padding, padding, docWidth, docHeight, size * 0.08);
+      ctx.fill();
+
+      // Draw lines (text representation)
+      const lineHeight = size * 0.08;
+      const lineSpacing = size * 0.12;
+      const lineLeft = padding + size * 0.15;
+      const lineRight = padding + docWidth - size * 0.15;
+      const startY = padding + size * 0.2;
+
+      ctx.strokeStyle = '#667eea';
+      ctx.lineWidth = Math.max(1, size * 0.03);
+      ctx.lineCap = 'round';
+
+      for (let i = 0; i < 3; i++) {
+        const y = startY + i * lineSpacing;
+        ctx.beginPath();
+        ctx.moveTo(lineLeft, y);
+        ctx.lineTo(lineRight - (i === 2 ? size * 0.2 : 0), y);
+        ctx.stroke();
+      }
+    }
+
+    // Generate all icons
+    drawIcon(document.getElementById('icon16'));
+    drawIcon(document.getElementById('icon48'));
+    drawIcon(document.getElementById('icon128'));
+  </script>
+</body>
+</html>
