@@ -3,7 +3,7 @@
 > Chrome Extension para copiar transcrições limpas diretamente de páginas do tldv.io
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome-Extension-blue)](https://github.com/yourusername/tldv-copy-transcription)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome-Extension-blue)](https://github.com/JulioLTNeto/tldv-copy-transcription)
 
 Uma extensão do Google Chrome que permite copiar transcrições de reuniões do [tldv.io](https://tldv.io) em formato Markdown limpo com apenas um clique.
 
@@ -28,7 +28,7 @@ _A extensão estará disponível na Chrome Web Store em breve._
 
 1. **Clone o repositório**
    ```bash
-   git clone https://github.com/yourusername/tldv-copy-transcription.git
+   git clone https://github.com/JulioLTNeto/tldv-copy-transcription.git
    cd tldv-copy-transcription
    ```
 
@@ -151,6 +151,6 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 ## 📧 Contato
 
-Julio Leite - [@yourusername](https://github.com/yourusername)
+Julio Leite - [@JulioLTNeto](https://github.com/JulioLTNeto)
 
-Link do Projeto: [https://github.com/yourusername/tldv-copy-transcription](https://github.com/yourusername/tldv-copy-transcription)
+Link do Projeto: [https://github.com/JulioLTNeto/tldv-copy-transcription](https://github.com/JulioLTNeto/tldv-copy-transcription)
