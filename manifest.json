@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Transcription Extractor",
+  "name": "tldv Copy Transcription",
   "version": "1.0.0",
-  "description": "Extract clean transcriptions from tldv.io meeting pages",
+  "description": "Copy clean transcriptions from tldv.io meeting pages in Markdown format",
   "permissions": [
     "clipboardWrite"
   ],

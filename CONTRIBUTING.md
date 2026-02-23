@@ -1,6 +1,6 @@
-# Contribuindo para Transcription Extractor
+# Contribuindo para tldv Copy Transcription
 
-Obrigado por considerar contribuir com o Transcription Extractor! 🎉
+Obrigado por considerar contribuir com o tldv Copy Transcription! 🎉
 
 ## Como Contribuir
 
